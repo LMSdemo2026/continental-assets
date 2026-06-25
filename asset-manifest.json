@@ -1,0 +1,175 @@
+{
+  "cdnBase": null,
+  "assets": {
+    "startBg": {
+      "assetId": "start-bg",
+      "usage": "start screen full-bleed background",
+      "filename": "start-bg.webp",
+      "format": "webp",
+      "bytes": 82170,
+      "dimensions": "760x1350",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/start-bg.webp",
+      "url": null
+    },
+    "gameplayBg": {
+      "assetId": "gameplay-bg",
+      "usage": "gameplay board atmospheric background",
+      "filename": "gameplay-bg.webp",
+      "format": "webp",
+      "bytes": 59838,
+      "dimensions": "900x1350",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/gameplay-bg.webp",
+      "url": null
+    },
+    "titleCrest": {
+      "assetId": "title-crest",
+      "usage": "start/result crest",
+      "filename": "title-crest.webp",
+      "format": "webp",
+      "bytes": 13326,
+      "dimensions": "256x256",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/title-crest.webp",
+      "url": null
+    },
+    "coin": {
+      "assetId": "coin-icon",
+      "usage": "HUD coin icon",
+      "filename": "coin-icon.webp",
+      "format": "webp",
+      "bytes": 3674,
+      "dimensions": "96x96",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/coin-icon.webp",
+      "url": null
+    },
+    "marker": {
+      "assetId": "marker-icon",
+      "usage": "HUD marker icon",
+      "filename": "marker-icon.webp",
+      "format": "webp",
+      "bytes": 2532,
+      "dimensions": "96x96",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/marker-icon.webp",
+      "url": null
+    },
+    "clockIcon": {
+      "assetId": "clock-icon",
+      "usage": "clock face reference",
+      "filename": "clock-icon.webp",
+      "format": "webp",
+      "bytes": 6364,
+      "dimensions": "160x160",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/clock-icon.webp",
+      "url": null
+    },
+    "concierge": {
+      "assetId": "concierge-token",
+      "usage": "board concierge token",
+      "filename": "concierge-token.webp",
+      "format": "webp",
+      "bytes": 4004,
+      "dimensions": "128x128",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/concierge-token.webp",
+      "url": null
+    },
+    "target": {
+      "assetId": "target-token",
+      "usage": "board target token",
+      "filename": "target-token.webp",
+      "format": "webp",
+      "bytes": 4646,
+      "dimensions": "128x128",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/target-token.webp",
+      "url": null
+    },
+    "assassin": {
+      "assetId": "assassin-token",
+      "usage": "board assassin token",
+      "filename": "assassin-token.webp",
+      "format": "webp",
+      "bytes": 4092,
+      "dimensions": "128x128",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/assassin-token.webp",
+      "url": null
+    },
+    "guest": {
+      "assetId": "guest-token",
+      "usage": "board guest token",
+      "filename": "guest-token.webp",
+      "format": "webp",
+      "bytes": 2846,
+      "dimensions": "128x128",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/guest-token.webp",
+      "url": null
+    },
+    "moveIcon": {
+      "assetId": "move-icon",
+      "usage": "Move command card icon",
+      "filename": "move-icon.webp",
+      "format": "webp",
+      "bytes": 3734,
+      "dimensions": "96x96",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/move-icon.webp",
+      "url": null
+    },
+    "inspectIcon": {
+      "assetId": "inspect-icon",
+      "usage": "Inspect command card icon",
+      "filename": "inspect-icon.webp",
+      "format": "webp",
+      "bytes": 2060,
+      "dimensions": "96x96",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/inspect-icon.webp",
+      "url": null
+    },
+    "redirectIcon": {
+      "assetId": "redirect-icon",
+      "usage": "Redirect command card icon",
+      "filename": "redirect-icon.webp",
+      "format": "webp",
+      "bytes": 4592,
+      "dimensions": "96x96",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/redirect-icon.webp",
+      "url": null
+    },
+    "lockIcon": {
+      "assetId": "lock-icon",
+      "usage": "Lock Room command card icon",
+      "filename": "lock-icon.webp",
+      "format": "webp",
+      "bytes": 3408,
+      "dimensions": "96x96",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/lock-icon.webp",
+      "url": null
+    },
+    "invokeMarkerIcon": {
+      "assetId": "invoke-marker-icon",
+      "usage": "Invoke Marker command card icon",
+      "filename": "invoke-marker-icon.webp",
+      "format": "webp",
+      "bytes": 2824,
+      "dimensions": "96x96",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/invoke-marker-icon.webp",
+      "url": null
+    },
+    "bellIcon": {
+      "assetId": "bell-icon",
+      "usage": "start screen service bell",
+      "filename": "bell-icon.webp",
+      "format": "webp",
+      "bytes": 3866,
+      "dimensions": "160x160",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/bell-icon.webp",
+      "url": null
+    },
+    "dogtagIcon": {
+      "assetId": "dogtag-icon",
+      "usage": "start screen dog tag decor",
+      "filename": "dogtag-icon.webp",
+      "format": "webp",
+      "bytes": 2116,
+      "dimensions": "120x120",
+      "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/dogtag-icon.webp",
+      "url": null
+    }
+  }
+}
