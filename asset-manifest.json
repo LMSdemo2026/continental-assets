@@ -1,5 +1,5 @@
 {
-  "cdnBase": null,
+  "cdnBase": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0",
   "assets": {
     "startBg": {
       "assetId": "start-bg",
@@ -9,7 +9,7 @@
       "bytes": 82170,
       "dimensions": "760x1350",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/start-bg.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/start-bg.webp"
     },
     "gameplayBg": {
       "assetId": "gameplay-bg",
@@ -19,7 +19,7 @@
       "bytes": 59838,
       "dimensions": "900x1350",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/gameplay-bg.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/gameplay-bg.webp"
     },
     "titleCrest": {
       "assetId": "title-crest",
@@ -29,7 +29,7 @@
       "bytes": 13326,
       "dimensions": "256x256",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/title-crest.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/title-crest.webp"
     },
     "coin": {
       "assetId": "coin-icon",
@@ -39,7 +39,7 @@
       "bytes": 3674,
       "dimensions": "96x96",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/coin-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/coin-icon.webp"
     },
     "marker": {
       "assetId": "marker-icon",
@@ -49,7 +49,7 @@
       "bytes": 2532,
       "dimensions": "96x96",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/marker-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/marker-icon.webp"
     },
     "clockIcon": {
       "assetId": "clock-icon",
@@ -59,7 +59,7 @@
       "bytes": 6364,
       "dimensions": "160x160",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/clock-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/clock-icon.webp"
     },
     "concierge": {
       "assetId": "concierge-token",
@@ -69,7 +69,7 @@
       "bytes": 4004,
       "dimensions": "128x128",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/concierge-token.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/concierge-token.webp"
     },
     "target": {
       "assetId": "target-token",
@@ -79,7 +79,7 @@
       "bytes": 4646,
       "dimensions": "128x128",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/target-token.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/target-token.webp"
     },
     "assassin": {
       "assetId": "assassin-token",
@@ -89,7 +89,7 @@
       "bytes": 4092,
       "dimensions": "128x128",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/assassin-token.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/assassin-token.webp"
     },
     "guest": {
       "assetId": "guest-token",
@@ -99,7 +99,7 @@
       "bytes": 2846,
       "dimensions": "128x128",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/guest-token.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/guest-token.webp"
     },
     "moveIcon": {
       "assetId": "move-icon",
@@ -109,7 +109,7 @@
       "bytes": 3734,
       "dimensions": "96x96",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/move-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/move-icon.webp"
     },
     "inspectIcon": {
       "assetId": "inspect-icon",
@@ -119,7 +119,7 @@
       "bytes": 2060,
       "dimensions": "96x96",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/inspect-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/inspect-icon.webp"
     },
     "redirectIcon": {
       "assetId": "redirect-icon",
@@ -129,7 +129,7 @@
       "bytes": 4592,
       "dimensions": "96x96",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/redirect-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/redirect-icon.webp"
     },
     "lockIcon": {
       "assetId": "lock-icon",
@@ -139,7 +139,7 @@
       "bytes": 3408,
       "dimensions": "96x96",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/lock-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/lock-icon.webp"
     },
     "invokeMarkerIcon": {
       "assetId": "invoke-marker-icon",
@@ -149,7 +149,7 @@
       "bytes": 2824,
       "dimensions": "96x96",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/invoke-marker-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/invoke-marker-icon.webp"
     },
     "bellIcon": {
       "assetId": "bell-icon",
@@ -159,7 +159,7 @@
       "bytes": 3866,
       "dimensions": "160x160",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/bell-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/bell-icon.webp"
     },
     "dogtagIcon": {
       "assetId": "dogtag-icon",
@@ -169,7 +169,7 @@
       "bytes": 2116,
       "dimensions": "120x120",
       "relativePath": ".planning/assets/05-aaa-visual-direction/optimized/phase7/dogtag-icon.webp",
-      "url": null
+      "url": "https://cdn.jsdelivr.net/gh/LMSdemo2026/continental-assets@v1.0.0/dogtag-icon.webp"
     }
   }
 }
